@@ -1,0 +1,21 @@
+-- PREPARED ONLY: not executed. Direct staging endpoint and CA must be supplied
+-- explicitly by the reviewed command. No migration or app routine is invoked.
+-- SQL cannot report/prove libpq's client sslmode or sslrootcert settings.
+\set ON_ERROR_STOP on
+\set ON_ERROR_ROLLBACK off
+\pset pager off
+\conninfo
+BEGIN READ ONLY;
+SELECT now() AS observed_at,
+       current_database() AS database_name,
+       session_user,
+       current_user,
+       inet_server_addr() AS server_address,
+       inet_server_port() AS server_port,
+       current_setting('transaction_read_only') AS transaction_read_only,
+       s.ssl AS tls_in_use,
+       s.version AS tls_protocol,
+       s.cipher AS tls_cipher
+FROM pg_stat_ssl s
+WHERE s.pid = pg_backend_pid();
+COMMIT;

@@ -1,0 +1,17 @@
+{
+  "status": "PROPOSAL_NOT_PROVISIONED",
+  "target_project_ref": "nsazrpclkscyzicgmrif",
+  "configuration": {
+    "id": "vendor-portfolios",
+    "name": "vendor-portfolios",
+    "public": true,
+    "file_size_limit": 5242880,
+    "allowed_mime_types": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ]
+  },
+  "objects_to_copy": 0,
+  "provisioning": "Separately approved Storage Dashboard/API operation; no SQL INSERT into managed storage tables. Do not copy source files/object rows."
+}

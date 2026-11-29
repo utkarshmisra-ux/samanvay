@@ -1,0 +1,121 @@
+{
+  "status": "PROPOSED_NOT_EXECUTED_NOT_APPROVED",
+  "recorded_date_ist": "2026-11-22",
+  "target_project_ref": "nsazrpclkscyzicgmrif",
+  "source_of_truth": "docs/prototype-persistence-audit-20261122.md",
+  "plan": "docs/phase1-foundation-auth-plan-20261122.md",
+  "test_plan": "docs/phase1-foundation-auth-test-plan-20261122.md",
+  "execution_stages_separately_approved": [
+    "A_revised_baseline_STOP_at_fidelity_C1",
+    "B_existing_004_STOP_at_privilege_verification",
+    "C_new_006_STOP_at_policy_verification"
+  ],
+  "excluded": [
+    "005_replay",
+    "001_002_patch_replay",
+    "003_commerce",
+    "bucket_provisioning",
+    "Auth_accounts_or_fixture_writes",
+    "project_settings",
+    "frontend_changes"
+  ],
+  "inputs": [
+    {
+      "path": "docs/sql/baselines/20261105_step117_119_post119_staging_baseline_revised_proposal.sql",
+      "sha256": "b8bedd25fccc59ae1ea70098cf33eb172ed20a7ac626540ddeeb8be5101d53c7"
+    },
+    {
+      "path": "docs/sql/proposals/202611030004_step120b_legacy_truncate_hardening_proposal.sql",
+      "sha256": "5729e56f606016b5f7cd76206cd2abc3c9e314f27440d941db1353ad88c8de0e"
+    },
+    {
+      "path": "docs/sql/proposals/202611220006_phase1_access_caps_proposal.sql",
+      "sha256": "1bfda54b0eb62a82d32517e01c2530090d5c13f63ba4298e02a55220a6d88e43"
+    },
+    {
+      "path": "docs/sql/proposals/phase1/01-baseline-submission.psql",
+      "sha256": "705ae68231d3ec2fda84ea3d2f70738b1a273b9dcbe3e7b50bfe18080d58662d"
+    },
+    {
+      "path": "docs/sql/proposals/phase1/02-hardening-submission.psql",
+      "sha256": "9c8d2f659dd7ae61efb0faf4a3953d30f09193a6ed539d7f37becf447ce6319e"
+    },
+    {
+      "path": "docs/sql/proposals/phase1/03-access-caps-submission.psql",
+      "sha256": "c7f5718d5644d792f53d3321a42338c238b5d67c35402e978b4002f0ef0518aa"
+    },
+    {
+      "path": "docs/sql/inspections/phase1-security-postflight.sql",
+      "sha256": "73bfe2ab15a91f1984e6305511f1e162d683cc8fda860d31b722505187e4bd45"
+    },
+    {
+      "path": "docs/sql/inspections/step120b-deployment-capabilities.sql",
+      "sha256": "ed11a6b53d555d3b8d329c8d0ff0c19746b1e6188d0868850c246c3b12c30404"
+    },
+    {
+      "path": "docs/sql/inspections/step120b-baseline-install-preflight.sql",
+      "sha256": "f277577906225acc309b5d2d4f7c1f616c002c3c65177a7a0d2296ee7303a3ea"
+    },
+    {
+      "path": "docs/sql/inspections/step120b-baseline-install-postflight.sql",
+      "sha256": "2abbddeb895bcc1d5385ab7cb4918bad2c3405b6e93027229e371569437c3d8c"
+    },
+    {
+      "path": "docs/sql/inspections/step120b-baseline-catalog-capture.sql",
+      "sha256": "84c674f4bb245689275a0500d833a5d3ed04cdd254d9f4c3037ff7674843bce4"
+    },
+    {
+      "path": "docs/sql/inspections/step120b-005-dashboard-checkpoint.sql",
+      "sha256": "33a94cd1ce1ac863cf8e65d6ff0baf18dac584dc5c6616cafa1319abe27c2e83"
+    },
+    {
+      "path": "docs/sql/baselines/step120b-vendor-portfolios-config.json",
+      "sha256": "9dd31458b4995fdbf75b16f937b38c6df7d63add2aaf72dd4fdc576fa7eac786"
+    }
+  ],
+  "psql_includes": [
+    {
+      "script": "docs/sql/proposals/phase1/01-baseline-submission.psql",
+      "includes": "docs/sql/baselines/20261105_step117_119_post119_staging_baseline_revised_proposal.sql"
+    },
+    {
+      "script": "docs/sql/proposals/phase1/02-hardening-submission.psql",
+      "includes": "docs/sql/proposals/202611030004_step120b_legacy_truncate_hardening_proposal.sql"
+    },
+    {
+      "script": "docs/sql/proposals/phase1/03-access-caps-submission.psql",
+      "includes": "docs/sql/proposals/202611220006_phase1_access_caps_proposal.sql"
+    }
+  ],
+  "verification": {
+    "local_hashes_and_include_paths": "PASS",
+    "postgres_syntax_parser": "NOT_RUN",
+    "database_connections": 0,
+    "sql_execution": "NOT_RUN",
+    "RLS_runtime_tests": "NOT_RUN"
+  },
+  "risks": [
+    "Original baseline temporarily reproduces legacy TRUNCATE; quiet window required until separately approved hardening passes.",
+    "006 changes expected public policy count 48 to 51 and requires a new review of later commerce fingerprint and hold removal.",
+    "Session marker is operator attestation, never independent endpoint identity.",
+    "SQL catalog counts do not prove full definition equality or normal-user isolation."
+  ],
+  "publication_copy": {
+    "purpose": "Historical/documentary public derivative, not an execution approval manifest",
+    "comment_redactions": [
+      {
+        "path": "docs/sql/baselines/20261103_step117_119_post119_staging_baseline_proposal.sql",
+        "original_frozen_sha256": "492fad14c7bb3d5ee80e1e6f1ae0b9a6895ce84418b9f96c03d68465d4689868",
+        "public_copy_sha256": "4d3d828f04782aa53d4985dc0d1c2f843c3c3568aad26923ac8b5ebc9ca1bcad",
+        "change": "Comment-only original-environment identifier redaction; SQL statements unchanged"
+      },
+      {
+        "path": "docs/sql/baselines/20261105_step117_119_post119_staging_baseline_revised_proposal.sql",
+        "original_frozen_sha256": "b8bedd25fccc59ae1ea70098cf33eb172ed20a7ac626540ddeeb8be5101d53c7",
+        "public_copy_sha256": "75c392bb06ab7e2e355afc95468e885dca86c26cf6819f5b051ba67a86ca3e42",
+        "change": "Comment-only original-environment identifier redaction; SQL statements unchanged"
+      }
+    ],
+    "warning": "Private frozen artifacts and their execution approvals are unchanged. Public SQL bodies are preserved but redacted file hashes differ; do not use this copy to replay release migrations."
+  }
+}

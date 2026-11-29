@@ -1,0 +1,22 @@
+-- PSQL-ONLY PROPOSAL. Separate 004-only approval and verified baseline required.
+-- Same verified direct staging connection requirements as stage 01.
+-- Frozen 004 has no project guard: the wrapper checks its attestation and role.
+\set ON_ERROR_STOP on
+\set ON_ERROR_ROLLBACK off
+\pset pager off
+SET SESSION samanvay.stage_target_ref = 'nsazrpclkscyzicgmrif';
+BEGIN READ ONLY;
+SELECT current_user='postgres' AND session_user='postgres'
+  AND current_setting('samanvay.stage_target_ref',true)='nsazrpclkscyzicgmrif'
+  AND current_setting('server_version_num')::int BETWEEN 170000 AND 179999
+  AS phase1_context_ok
+\gset
+COMMIT;
+\if :phase1_context_ok
+\else
+  \echo STOP: unexpected execution context. No hardening submitted.
+  \quit 3
+\endif
+\ir ../202611030004_step120b_legacy_truncate_hardening_proposal.sql
+RESET samanvay.stage_target_ref;
+\echo STOP: verify 0/28 effective application TRUNCATE privileges, preserve comparison, seek separate 006 approval.

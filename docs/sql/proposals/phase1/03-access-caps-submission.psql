@@ -1,0 +1,9 @@
+-- PSQL-ONLY PROPOSAL. Separate 006-only approval after verified baseline + 004.
+-- Direct staging connection only, psql -X with ON_ERROR_STOP, no outer transaction.
+\set ON_ERROR_STOP on
+\set ON_ERROR_ROLLBACK off
+\pset pager off
+SET SESSION samanvay.stage_target_ref = 'nsazrpclkscyzicgmrif';
+\ir ../202611220006_phase1_access_caps_proposal.sql
+RESET samanvay.stage_target_ref;
+\echo STOP: compare three new restrictive policies and run separately authorized Phase 1 checks. No Auth fixtures or bucket creation included.

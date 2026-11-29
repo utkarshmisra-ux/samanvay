@@ -1,0 +1,12 @@
+-- PSQL-ONLY PROPOSAL. No execution authorized by preparing this file.
+-- Direct verify-full staging connection, independently checked before invocation.
+-- Run with psql -X -v ON_ERROR_STOP=1 -v ON_ERROR_ROLLBACK=off -f.
+-- No --single-transaction. The included frozen SQL owns BEGIN/COMMIT.
+-- Confirm full fresh preflight and the source hash in manifest.json first.
+\set ON_ERROR_STOP on
+\set ON_ERROR_ROLLBACK off
+\pset pager off
+SET SESSION samanvay.stage_target_ref = 'nsazrpclkscyzicgmrif';
+\ir ../../baselines/20261105_step117_119_post119_staging_baseline_revised_proposal.sql
+RESET samanvay.stage_target_ref;
+\echo Baseline request finished. STOP: inspect fidelity, preserve C1 and seek separate 004 approval. A RESET failure does not undo COMMIT.

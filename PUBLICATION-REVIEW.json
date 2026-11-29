@@ -1,0 +1,242 @@
+{
+  "date_ist": "2026-11-29",
+  "status": "TECHNICALLY_READY_FOR_PRIVATE_SOURCE_UPLOAD_AFTER_OWNER_APPROVAL",
+  "publication_variant": "No-config local demo with original SVG artwork; deployed cloud release remains separate",
+  "counts": {
+    "publication_files": 246,
+    "manifest_payload_files": 244,
+    "source_inventory_files": 413,
+    "reused_or_transformed_source_inputs": 228,
+    "excluded_source_files": 185,
+    "excluded_cache_directories_not_enumerated": [
+      "node_modules",
+      ".vercel",
+      ".output",
+      "dist",
+      "dist-ssr",
+      ".tanstack",
+      ".nitro",
+      ".wrangler",
+      ".cache"
+    ]
+  },
+  "checks": {
+    "dependency_install": {
+      "command": "npm ci --ignore-scripts --no-audit --no-fund",
+      "exit_status": 0,
+      "isolated_public_npm_userconfig": true,
+      "private_env_used": false
+    },
+    "final_build": {
+      "command": "npm run build",
+      "node": "v24.22.1",
+      "exit_status": 0,
+      "backend_settings": "ABSENT; existing local demo",
+      "note": "Final build follows publication-only label/alt-text changes; dependency versions/resolutions unchanged"
+    },
+    "targeted_render": {
+      "status": "PASS",
+      "accepted_landing_and_original_artwork_check": true,
+      "local_demo_checks": [
+        {
+          "label": "Fresh no-config local server returns rendered HTML",
+          "status": "PASS"
+        },
+        {
+          "label": "No-config login offers local demo; no Supabase session storage",
+          "status": "PASS"
+        },
+        {
+          "label": "Existing synthetic vendor demo opens without backend configuration",
+          "status": "PASS"
+        },
+        {
+          "label": "Demo vendor portfolio replacement images load",
+          "status": "PASS"
+        },
+        {
+          "label": "Rendered demo attempted no Supabase/Lovable request and retains no cloud session",
+          "status": "PASS"
+        }
+      ],
+      "backend_request_attempts": 0,
+      "external_browser_requests": "Blocked before sending; only public font request observed and blocked",
+      "prior_harness_stop": "Text selector was case-sensitive against CSS-uppercase text; corrected without application fix"
+    },
+    "secret_scan": {
+      "source_text_files": 243,
+      "compiled_text_files": 234,
+      "actual_sensitive_findings": 0,
+      "private_keys_tokens_identities_original_project_reference": "No detected match",
+      "intentional_demo_unit_test_values": "Retained generic non-sensitive fixtures and local demo constants; controlled staging fixture files excluded",
+      "limits": "Bounded pattern/context review, not a universal forensic guarantee; no Git history exists to scan"
+    },
+    "SVG_and_assets": "All included SVG XML validated; no external image/script resources; hero and demo vendor images rendered; screenshot visually reviewed",
+    "public_links": "PASS",
+    "authoritative_inputs_unchanged": 225,
+    "original_source_and_accepted_evidence_hashes_unchanged": 241,
+    "release_manifest_unchanged": true,
+    "encrypted_release_DMG_unchanged": true,
+    "application_RLS_suites_repeated": 0,
+    "SQL_or_deployment_changes": 0,
+    "Git_actions": 0
+  },
+  "attribution": {
+    "credits": "Lovable credit, original comments, dependency declarations and third-party notices retained",
+    "metadata": "Internal .lovable/.workspace/.codex/.vercel omitted; independent build passed without them",
+    "remaining_questions": [
+      "Standalone upstream notice text for Lovable config package not located; package implementation and build output are NOT included. Confirm before any separately bundled redistribution.",
+      "Exact generated UI revision and account-specific Lovable terms not independently established; existing applicable upstream notices preserved."
+    ]
+  },
+  "remaining_upload_gate": "Owner must review and explicitly approve; no upload has occurred",
+  "public_release_gate": "Separate explicit public publication approval; no claim of exact deployment-to-Git provenance",
+  "qualification": "Source-only technical/privacy readiness; not a blanket rights or contractual clearance opinion",
+  "changed_existing_inputs": [
+    {
+      "source_path": "src/components/wa/AuthForm.tsx",
+      "publication_path": "src/components/wa/AuthForm.tsx",
+      "source_sha256": "495e6adf118524e59466b853e015c2e56ccbcf976dc249c32419295d39d24ede",
+      "publication_sha256": "db9afc6819f86d1ccf00d2da60a409778e72ed9632707c70a9ce7f45ac835c94"
+    },
+    {
+      "source_path": "src/components/wa/portfolioImages.ts",
+      "publication_path": "src/components/wa/portfolioImages.ts",
+      "source_sha256": "1d30e11445b0fd388934bd0baeb9c05a946c8ad2b897c38490300970faeac1ca",
+      "publication_sha256": "7b8edcc8d9d4405ed8aad43646dcdf8ccbe469c5b264088a9cb9f4a4b1fc87a0"
+    },
+    {
+      "source_path": "src/lib/marketSeed.ts",
+      "publication_path": "src/lib/marketSeed.ts",
+      "source_sha256": "14e85d0976529f63a134b52b7e0d2a72ace8b80718d62b8b088df504eaf60fb0",
+      "publication_sha256": "14b098da778e5e2a929cc8c18fcfa8a95fc100f5a7a4b901aa50afb18026a5c7"
+    },
+    {
+      "source_path": "src/lib/seed.ts",
+      "publication_path": "src/lib/seed.ts",
+      "source_sha256": "00abf677e175b3dc999ac74c570521f1c68ce8ce7e394b0d0c0360cb247869b4",
+      "publication_sha256": "f43a5341ad12e838c5fbd3e0312cb06b70fb366b4499f47454c3ae8c5b89297a"
+    },
+    {
+      "source_path": "src/routes/__root.tsx",
+      "publication_path": "src/routes/__root.tsx",
+      "source_sha256": "864bfe823690ce08dd1fdba6a3c09835e6b79ca2ffd3b9679a57eb059e90ca14",
+      "publication_sha256": "0edcdc589447d421bd8e3e14fc69e30990123f06d3551ceceee8b8e9898cf373"
+    },
+    {
+      "source_path": "src/routes/index.tsx",
+      "publication_path": "src/routes/index.tsx",
+      "source_sha256": "efe419dce0506b20b7cc218aed3e8c0ab4eca7a8d8b50b7635587d94657b3692",
+      "publication_sha256": "fd1619d994fa38485b66724aa1b6e4e8a5557e7f9330873d780abf304ef510c0"
+    },
+    {
+      "source_path": "docs/sql/baselines/20261103_step117_119_post119_staging_baseline_proposal.sql",
+      "publication_path": "docs/sql/baselines/20261103_step117_119_post119_staging_baseline_proposal.sql",
+      "source_sha256": "492fad14c7bb3d5ee80e1e6f1ae0b9a6895ce84418b9f96c03d68465d4689868",
+      "publication_sha256": "4d3d828f04782aa53d4985dc0d1c2f843c3c3568aad26923ac8b5ebc9ca1bcad"
+    },
+    {
+      "source_path": "docs/sql/baselines/20261105_step117_119_post119_staging_baseline_revised_proposal.sql",
+      "publication_path": "docs/sql/baselines/20261105_step117_119_post119_staging_baseline_revised_proposal.sql",
+      "source_sha256": "b8bedd25fccc59ae1ea70098cf33eb172ed20a7ac626540ddeeb8be5101d53c7",
+      "publication_sha256": "75c392bb06ab7e2e355afc95468e885dca86c26cf6819f5b051ba67a86ca3e42"
+    },
+    {
+      "source_path": "docs/sql/proposals/phase1/manifest.json",
+      "publication_path": "docs/sql/proposals/phase1/manifest.json",
+      "source_sha256": "880b305a93b0e8312e60707c5917db7a699c68c3ca7ce723b90f804717a040b6",
+      "publication_sha256": "7adaa4ae1083262ced4e4917a33b207ae5e079cc433511bfbee099b86c3c96b4"
+    },
+    {
+      "source_path": "supabase/migrations/202611030001_signup_profile_role_allowlist.sql",
+      "publication_path": "docs/sql/historical/202611030001_signup_profile_role_allowlist.sql",
+      "source_sha256": "f0c72894a3f1acc1bfc84492c0429d7b42677bf2459ccccfa8c9b957213731a8",
+      "publication_sha256": "f0c72894a3f1acc1bfc84492c0429d7b42677bf2459ccccfa8c9b957213731a8"
+    },
+    {
+      "source_path": "supabase/migrations/202611030002_step119_vendor_security_proposal.sql",
+      "publication_path": "docs/sql/historical/202611030002_step119_vendor_security_proposal.sql",
+      "source_sha256": "11be0f8a143a89a05d134f38b4c526ef9f2dad5dc0f72739f56d74e1f0a324b9",
+      "publication_sha256": "11be0f8a143a89a05d134f38b4c526ef9f2dad5dc0f72739f56d74e1f0a324b9"
+    },
+    {
+      "source_path": "package.json",
+      "publication_path": "package.json",
+      "source_sha256": "148d2167be8cf6d140ab5874eabd642af5e26f212f245e3a1e8d75e5370aeaef",
+      "publication_sha256": "bab962f3e85af19666a88356b8a1cb226e6815f5b1fb0faedc595662c4edb84e"
+    },
+    {
+      "source_path": "package-lock.json",
+      "publication_path": "package-lock.json",
+      "source_sha256": "00f635df9b3b44e2501ad30cd08cd97a6ea96f85a1d305aadae6c5812f2eb943",
+      "publication_sha256": "578380ad70386b6a14f32c832d6aaa24665b2b4002083df597348a061bb1c9cc"
+    },
+    {
+      "source_path": "vite.config.ts",
+      "publication_path": "vite.config.ts",
+      "source_sha256": "0065c8019844b9f3ab4bddd5b46905720fc9132aa8c3a639a26358f83e02743d",
+      "publication_sha256": "078f81b3a2dd896a5afd71f3a52d1ff4cd9d8fb5c482f7e9194ef3bf492059db"
+    },
+    {
+      "source_path": "THIRD_PARTY_NOTICES.md",
+      "publication_path": "THIRD_PARTY_NOTICES.md",
+      "source_sha256": "6c8e0a42a12ef0b0284b1806322269a42f9a768ba6361b9b8edc5c06ad362043",
+      "publication_sha256": "320d65ec1807fcfe6b2ae73fe90676b07acb5300adbc9c4183be60601e660821"
+    },
+    {
+      "source_path": "ASSET-LICENSES.md",
+      "publication_path": "ASSET-LICENSES.md",
+      "source_sha256": "4ed29cbf96d15d352bc25c5ff0f2667c6b1d8ffa868918c209f870daa5845f07",
+      "publication_sha256": "cf03e50ce1276a9c53763a5d3a9f5d6cb3473a41763e0712fba32cb2251e6ea4"
+    },
+    {
+      "source_path": "docs/public/INDEX.md",
+      "publication_path": "docs/public/INDEX.md",
+      "source_sha256": "07b9b80c7768f061bdc333f51d0df9295189be8fedf391a1ed93c25eb9a6e567",
+      "publication_sha256": "cb02346e47ffce061533810cb82d6a9e1c3b629cd4f5d5cfb3f7a6b3a440019a"
+    },
+    {
+      "source_path": "docs/public/README.md",
+      "publication_path": "docs/public/README.md",
+      "source_sha256": "e48054813e8ef809482681c5d90de352224032223573ec1d7e5465918e74fe26",
+      "publication_sha256": "9e8b55fc7cc5c538371ccacaac71c93328176a27a6bb3e3ba7a4dc01feda6289"
+    },
+    {
+      "source_path": "docs/public/decisions/licensing.md",
+      "publication_path": "docs/public/decisions/licensing.md",
+      "source_sha256": "d6c0a357dbc664a12f5599441bcb864ed9d9aac72e476b601b7bba24f87d5cfa",
+      "publication_sha256": "be0c996c23b34094f326dff0e27e36ae1d35ba9829478dec74de93bdfc5482c8"
+    },
+    {
+      "source_path": "docs/public/release/publication-differences.md",
+      "publication_path": "docs/public/release/publication-differences.md",
+      "source_sha256": "458772dff069e0f84998001e333e7552fc3dfd3c304c2c5ebb23401a43cfe718",
+      "publication_sha256": "8adac59ead8494a7e56c1aff800315b66256b4784c0493dd560b413a39827eab"
+    },
+    {
+      "source_path": "docs/product/01_Samanvay_Master_Documentation.md",
+      "publication_path": "docs/public/product/01_Samanvay_Master_Documentation.md",
+      "source_sha256": "97e2da0eae508e9ee2b109613d97cad3ee59f706721179a3d9425236d0289a8b",
+      "publication_sha256": "41a32d9fc5b037f290fea473309f9de3c45dc1f4b62c2b7dac35175d854ab97f"
+    },
+    {
+      "source_path": "docs/product/02_Samanvay_MVP_Summary.md",
+      "publication_path": "docs/public/product/02_Samanvay_MVP_Summary.md",
+      "source_sha256": "9f8cfc995ed903fbc4a743bc77de8db5d5f14e2d8df452c54fd93573dbc0430d",
+      "publication_sha256": "902387504f7019c1850da694014fa86b0633da6ad057d099b51e240694ea0ea6"
+    },
+    {
+      "source_path": "docs/product/03_Samanvay_Product_Pitch.md",
+      "publication_path": "docs/public/product/03_Samanvay_Product_Pitch.md",
+      "source_sha256": "39a385e40f66ba85fadd5222a9915b76e07cfd0e002170381568d2693f425c43",
+      "publication_sha256": "1503c27761022b2de9a3c7e02fb114efd38fe18b04432932171bbfe9fda03349"
+    },
+    {
+      "source_path": "docs/product/04_Samanvay_Interview_Case_Study.md",
+      "publication_path": "docs/public/product/04_Samanvay_Interview_Case_Study.md",
+      "source_sha256": "23fe9a1d90a0390b041351b5c9f15464fa455ae407deedbaaf6c93ab4fd4e17a",
+      "publication_sha256": "7b5929ebb5ecb52502ede591334979faa10d46482184c79390e78e84715cb322"
+    }
+  ],
+  "manifest_sha256": "01bc83e73532fb574410318e901ffa24c4dee21aa0222d8b6885e234d73f8ce0"
+}
