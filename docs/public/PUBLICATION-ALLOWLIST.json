@@ -1,5 +1,5 @@
 {
-  "status": "VERIFIED_CLEAN_SOURCE_ALLOWLIST_REQUIRES_OWNER_UPLOAD_APPROVAL",
+  "status": "OWNER_APPROVED_PUBLIC_PORTFOLIO_DOCUMENTATION_REVIEW",
   "date": "2026-11-29",
   "scope": "This separate no-config demo publication variant only; not the deployed V0.1 tree",
   "original_work_rights": "All rights reserved in original owned portions; upstream terms preserved",
@@ -35,21 +35,6 @@
       "sha256": "cf03e50ce1276a9c53763a5d3a9f5d6cb3473a41763e0712fba32cb2251e6ea4"
     },
     {
-      "path": "LICENSE.md",
-      "bytes": 2424,
-      "sha256": "553af0ef78b36145d72d9061544d48b0173565970721ee99071682a0e3b9bb29"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5879,
-      "sha256": "558004bd2ec8e9a6ef0a0dc92c692d72b504676ba86814d929f99635a6342070"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 2960,
-      "sha256": "320d65ec1807fcfe6b2ae73fe90676b07acb5300adbc9c4183be60601e660821"
-    },
-    {
       "path": "bun.lock",
       "bytes": 170389,
       "sha256": "2326988f7e6eba9ff2b0b9b1f4ba67ae02a6f860689ad90893f8297ea3692a95"
@@ -63,16 +48,6 @@
       "path": "components.json",
       "bytes": 443,
       "sha256": "37c484818824d2521eee3367e7aa2c2abbd19635d8103d19734b6e24603d0292"
-    },
-    {
-      "path": "docs/public/INDEX.md",
-      "bytes": 2509,
-      "sha256": "cb02346e47ffce061533810cb82d6a9e1c3b629cd4f5d5cfb3f7a6b3a440019a"
-    },
-    {
-      "path": "docs/public/README.md",
-      "bytes": 384,
-      "sha256": "9e8b55fc7cc5c538371ccacaac71c93328176a27a6bb3e3ba7a4dc01feda6289"
     },
     {
       "path": "docs/public/architecture/v01-architecture.md",
@@ -91,18 +66,23 @@
     },
     {
       "path": "docs/public/decisions/licensing.md",
-      "bytes": 1137,
-      "sha256": "be0c996c23b34094f326dff0e27e36ae1d35ba9829478dec74de93bdfc5482c8"
+      "bytes": 1572,
+      "sha256": "af37ed17454b3d08042e9bc188601f859753788e267a33f04d9cf986751bd025"
     },
     {
       "path": "docs/public/decisions/publication-copy.md",
-      "bytes": 2041,
-      "sha256": "2da0a5e0e730bde7c2254c5074c0ca232395a0e0d351f0c5c531dc52de8dddf1"
+      "bytes": 4164,
+      "sha256": "ad28e0431e552660ccc6729731e0879efc78f9451a05ec15334ffa1b901a52bf"
     },
     {
       "path": "docs/public/discovery/product-journey.md",
       "bytes": 809,
       "sha256": "5aea497dfd6ab1a0fec179dfee83abde5e0d56cda741e8fa3c7d32121c3e5967"
+    },
+    {
+      "path": "docs/public/INDEX.md",
+      "bytes": 2873,
+      "sha256": "7f1195e982da2c205bc67d13a79bd5806e0e84ce8e29423c04dae6f55717ce44"
     },
     {
       "path": "docs/public/legal/dependency-licenses.json",
@@ -111,8 +91,13 @@
     },
     {
       "path": "docs/public/legal/lovable-attribution.md",
-      "bytes": 2627,
-      "sha256": "3bd91534eb845273cf378d299e0ab15fdf1b84bea9d53c1156e3abdfae7d41c5"
+      "bytes": 3206,
+      "sha256": "90179dcd1ac87d18033ca6ba181837961b764e20efe60262549f2e3323be0dda"
+    },
+    {
+      "path": "docs/public/legal/publication-licensing-review.md",
+      "bytes": 2850,
+      "sha256": "27bc59d9db8d533fc1b3821109dda40b92f7d22aa39f548441ddd7d783ee9723"
     },
     {
       "path": "docs/public/legal/third-party-license-texts.txt",
@@ -150,19 +135,29 @@
       "sha256": "3e957dda82d2ca13a3a3ee38266767d3298cb393b6237ba31784d14d0dbc51b9"
     },
     {
+      "path": "docs/public/README.md",
+      "bytes": 384,
+      "sha256": "9e8b55fc7cc5c538371ccacaac71c93328176a27a6bb3e3ba7a4dc01feda6289"
+    },
+    {
+      "path": "docs/public/release/milestones.md",
+      "bytes": 1731,
+      "sha256": "f9a5b17065de19515d8f85763cf52f7cd224fd5d49f53421f7fb764635a35742"
+    },
+    {
       "path": "docs/public/release/publication-differences.md",
-      "bytes": 2608,
-      "sha256": "8adac59ead8494a7e56c1aff800315b66256b4784c0493dd560b413a39827eab"
+      "bytes": 2830,
+      "sha256": "f58f65b30f31d6bc209d6b26eb047790bd6fa3e398ebb02a7a697d3aa7fe0e7d"
+    },
+    {
+      "path": "docs/public/release/v0.1.0.md",
+      "bytes": 2333,
+      "sha256": "5d4c37908a881c30ca2318d30b9e8f37f618be588a04b14d346cd2e2a94f549a"
     },
     {
       "path": "docs/public/verification/release-summary.md",
       "bytes": 1016,
       "sha256": "03f4ca10affdfd07c4025d927fcc3fb1ecc8220c4b70372f28aa9c6f125ac802"
-    },
-    {
-      "path": "docs/sql/README.md",
-      "bytes": 859,
-      "sha256": "86873eeca2e5cfe1e107e7343d36349461e05747fc17f4ea5da19cc1a9fe5b58"
     },
     {
       "path": "docs/sql/baselines/20261103_step117_119_post119_staging_baseline_proposal.sql",
@@ -305,6 +300,11 @@
       "sha256": "7adaa4ae1083262ced4e4917a33b207ae5e079cc433511bfbee099b86c3c96b4"
     },
     {
+      "path": "docs/sql/README.md",
+      "bytes": 859,
+      "sha256": "86873eeca2e5cfe1e107e7343d36349461e05747fc17f4ea5da19cc1a9fe5b58"
+    },
+    {
       "path": "docs/sql/step-118-inspect-planner-access.sql",
       "bytes": 7283,
       "sha256": "2fb6d7180e02338a081e5d34a64269272173b7a19dea3b07030efd3b0bc9ed08"
@@ -313,6 +313,11 @@
       "path": "eslint.config.js",
       "bytes": 1250,
       "sha256": "3266245a1ff610a0b37dbb8b8c77b93a125e0d8758b9838cfd04b2e0a1397d56"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 2424,
+      "sha256": "553af0ef78b36145d72d9061544d48b0173565970721ee99071682a0e3b9bb29"
     },
     {
       "path": "package-lock.json",
@@ -333,6 +338,11 @@
       "path": "public/robots.txt",
       "bytes": 160,
       "sha256": "a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6528,
+      "sha256": "abfe12d89b3d8cca477d27258cec5f2dc52150f840d32dbd63b11c27650adea8"
     },
     {
       "path": "src/assets/floral-bg.svg",
@@ -675,6 +685,11 @@
       "sha256": "a72109db7fedbbbfcb267e126870e3cd6ed7c4572dfa424c723b917b3d829d10"
     },
     {
+      "path": "src/components/wa/market-ui.tsx",
+      "bytes": 4666,
+      "sha256": "d70365f62001713b0645a4e2149dcb3430bef54167a909b64c63ab57f924c4f8"
+    },
+    {
       "path": "src/components/wa/Onboarding.tsx",
       "bytes": 17048,
       "sha256": "01049463b9ca634620903c20d1a357ae28782b553ab9cc47d7bc79dba2653bc0"
@@ -698,6 +713,11 @@
       "path": "src/components/wa/Portfolio.tsx",
       "bytes": 6005,
       "sha256": "b1fac0bb68bfaa69e2529cca65e588de23d9e664e3177008754dc720215065b2"
+    },
+    {
+      "path": "src/components/wa/portfolioImages.ts",
+      "bytes": 1312,
+      "sha256": "7b8edcc8d9d4405ed8aad43646dcdf8ccbe469c5b264088a9cb9f4a4b1fc87a0"
     },
     {
       "path": "src/components/wa/Settings.tsx",
@@ -725,6 +745,21 @@
       "sha256": "84f1b37a671ff52baad09efbaea2cd3d866b340584adcece214728c7db9b311d"
     },
     {
+      "path": "src/components/wa/ui.tsx",
+      "bytes": 6643,
+      "sha256": "ab3ddda4224210f62286beae8af9be089c2d3962bfeee8681a35855a113e370c"
+    },
+    {
+      "path": "src/components/wa/useVendorCatalog.ts",
+      "bytes": 3299,
+      "sha256": "28ab5b7200d42ab4d4e64a0389eac7b49b481409734c238959c3a4c878092710"
+    },
+    {
+      "path": "src/components/wa/vendorCloud.test.tsx",
+      "bytes": 7428,
+      "sha256": "23046f871889788dfbf176b96103a5d3bb66a15c46b325dddde919a25e81693c"
+    },
+    {
       "path": "src/components/wa/VendorCloudWorkspace.tsx",
       "bytes": 1534,
       "sha256": "3dc053da1dba02519f8aedd8b7fac030c0b244f8e98985a06eb86e131045fd44"
@@ -743,31 +778,6 @@
       "path": "src/components/wa/Vendors.tsx",
       "bytes": 9914,
       "sha256": "e5783f7d9e442ce7306deef85c36100f7e9bcb2df01578ada98fb3c66a682a55"
-    },
-    {
-      "path": "src/components/wa/market-ui.tsx",
-      "bytes": 4666,
-      "sha256": "d70365f62001713b0645a4e2149dcb3430bef54167a909b64c63ab57f924c4f8"
-    },
-    {
-      "path": "src/components/wa/portfolioImages.ts",
-      "bytes": 1312,
-      "sha256": "7b8edcc8d9d4405ed8aad43646dcdf8ccbe469c5b264088a9cb9f4a4b1fc87a0"
-    },
-    {
-      "path": "src/components/wa/ui.tsx",
-      "bytes": 6643,
-      "sha256": "ab3ddda4224210f62286beae8af9be089c2d3962bfeee8681a35855a113e370c"
-    },
-    {
-      "path": "src/components/wa/useVendorCatalog.ts",
-      "bytes": 3299,
-      "sha256": "28ab5b7200d42ab4d4e64a0389eac7b49b481409734c238959c3a4c878092710"
-    },
-    {
-      "path": "src/components/wa/vendorCloud.test.tsx",
-      "bytes": 7428,
-      "sha256": "23046f871889788dfbf176b96103a5d3bb66a15c46b325dddde919a25e81693c"
     },
     {
       "path": "src/components/wa/workspace.tsx",
@@ -985,19 +995,9 @@
       "sha256": "d6421e79df35fd4cc744c782ddaeb0428f2eb5bb2ab87ab649de9542eb436bd4"
     },
     {
-      "path": "src/routeTree.gen.ts",
-      "bytes": 29445,
-      "sha256": "0e89034fd9d18ceb2734a714b8d8a9df2e9eda9c7404382f92ffb46fd652fd01"
-    },
-    {
       "path": "src/router.tsx",
       "bytes": 394,
       "sha256": "72b68964d3f55ba4f7dcf2a04aad9d97d7c61fabad13aec1d298f1e39ee59fcc"
-    },
-    {
-      "path": "src/routes/README.md",
-      "bytes": 835,
-      "sha256": "5c8187dbe79dac7a3c494f2600585508f5d15e75f04f21ea364d0de14de10575"
     },
     {
       "path": "src/routes/__root.tsx",
@@ -1150,6 +1150,11 @@
       "sha256": "a0ae7fe1613ffc0fea9181d878688b39cfe24d8f60e986ac4ea2b26e80b4024e"
     },
     {
+      "path": "src/routes/README.md",
+      "bytes": 835,
+      "sha256": "5c8187dbe79dac7a3c494f2600585508f5d15e75f04f21ea364d0de14de10575"
+    },
+    {
       "path": "src/routes/signup.tsx",
       "bytes": 1001,
       "sha256": "ab7c8372e109eb9c144cb187a4f87f4aa7098e60474ebaac76a846ae86831e82"
@@ -1185,6 +1190,11 @@
       "sha256": "1a8c4019ed6c816b947fe735766958c6c66c623b548cb7af89b2db25a4dc38e7"
     },
     {
+      "path": "src/routeTree.gen.ts",
+      "bytes": 29445,
+      "sha256": "0e89034fd9d18ceb2734a714b8d8a9df2e9eda9c7404382f92ffb46fd652fd01"
+    },
+    {
       "path": "src/server.ts",
       "bytes": 2048,
       "sha256": "f0ee683067afee145f81a63a3af76b3d3767e2a1f61f0e82582f8da184ad3ef6"
@@ -1208,6 +1218,11 @@
       "path": "src/test/setup.ts",
       "bytes": 446,
       "sha256": "049fd55d8c3bf8742482f5684ecf15407eadd752bad5e86907032112dc05a558"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 3519,
+      "sha256": "e4f2f6c2e12270eaeea5b5fae3800eca586b7b66c66c57c57f1a22db00fe901b"
     },
     {
       "path": "tsconfig.json",
@@ -1238,5 +1253,17 @@
     "Git metadata/history/remote configuration"
   ],
   "asset_policy": "Nine original SVG replacements are included; no unverified legacy binary included. Asset/difference registers record changes.",
-  "approval": "No Git init, repository creation, upload, push, release/tag or publication authorized or performed"
+  "approval": "Public visibility and annotated v0.1.0 explicitly approved; API execution is recorded separately, not inferred from this file",
+  "initial_snapshot": {
+    "commit": "3ef6995ce49518640023f2b0a301755d07003650",
+    "files": 246,
+    "manifest_sha256": "01bc83e73532fb574410318e901ffa24c4dee21aa0222d8b6885e234d73f8ce0",
+    "manifest_url": "https://github.com/utkarshmisra-ux/samanvay/blob/3ef6995ce49518640023f2b0a301755d07003650/docs/public/PUBLICATION-ALLOWLIST.json"
+  },
+  "documentation_revision": {
+    "scope": "Named Markdown/JSON launch documents only; runtime source/assets/dependencies unchanged",
+    "total_files": 249,
+    "source_review": "No application tests or full security/hash scans repeated; prior outcomes reused",
+    "approval": "Owner explicitly approved public visibility and annotated v0.1.0 on 29 November 2026"
+  }
 }

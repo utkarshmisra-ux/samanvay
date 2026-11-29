@@ -63,4 +63,10 @@ Copyright (c) 2026 Utkarsh Misra. **All rights reserved in original owned portio
 
 Legacy unverified photographs/favicon are not included. Replacement compositions are original SVG geometry, not traced from those files. [Asset provenance](ASSET-LICENSES.md) · [Lovable attribution review](docs/public/legal/lovable-attribution.md).
 
-No Git checkpoint is proved to match the deployment. No Git initialization, repository creation, upload, push or publication is authorized by this copy. Final publication approval remains with the owner.
+## Portfolio publication v0.1.0
+
+[Release notes](docs/public/release/v0.1.0.md) · [Milestones](docs/public/release/milestones.md) · [Scoped licensing GO](docs/public/legal/publication-licensing-review.md)
+
+This is the reconstructed, sanitized portfolio publication variant, based on approved snapshot `3ef6995ce49518640023f2b0a301755d07003650` plus documentation-only launch updates. It is not the exact deployed-source revision. The owner approved public launch and an annotated v0.1.0 tag on 29 November 2026. No application functionality or deployment configuration changes accompany this documentation update.
+
+The original technical checks in PUBLICATION-REVIEW.json are reused, not repeated; its historical source snapshot is distinguished from this documentation revision. Known original-work/platform/upstream exceptions remain in LICENSE.md.

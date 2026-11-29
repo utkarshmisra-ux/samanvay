@@ -1,10 +1,10 @@
 {
   "date_ist": "2026-11-29",
-  "status": "TECHNICALLY_READY_FOR_PRIVATE_SOURCE_UPLOAD_AFTER_OWNER_APPROVAL",
+  "status": "PUBLIC_PORTFOLIO_DOCUMENTATION_REVIEWED_OWNER_APPROVED",
   "publication_variant": "No-config local demo with original SVG artwork; deployed cloud release remains separate",
   "counts": {
-    "publication_files": 246,
-    "manifest_payload_files": 244,
+    "publication_files": 249,
+    "manifest_payload_files": 247,
     "source_inventory_files": 413,
     "reused_or_transformed_source_inputs": 228,
     "excluded_source_files": 185,
@@ -18,7 +18,8 @@
       ".nitro",
       ".wrangler",
       ".cache"
-    ]
+    ],
+    "initial_source_snapshot_files": 246
   },
   "checks": {
     "dependency_install": {
@@ -89,8 +90,8 @@
       "Exact generated UI revision and account-specific Lovable terms not independently established; existing applicable upstream notices preserved."
     ]
   },
-  "remaining_upload_gate": "Owner must review and explicitly approve; no upload has occurred",
-  "public_release_gate": "Separate explicit public publication approval; no claim of exact deployment-to-Git provenance",
+  "remaining_upload_gate": "Private upload completed; owner has now explicitly approved public visibility and annotated v0.1.0",
+  "public_release_gate": "Owner approval recorded; final execution evidence comes from public API/README/link/tag verification and publication receipt",
   "qualification": "Source-only technical/privacy readiness; not a blanket rights or contractual clearance opinion",
   "changed_existing_inputs": [
     {
@@ -238,5 +239,18 @@
       "publication_sha256": "7b5929ebb5ecb52502ede591334979faa10d46482184c79390e78e84715cb322"
     }
   ],
-  "manifest_sha256": "01bc83e73532fb574410318e901ffa24c4dee21aa0222d8b6885e234d73f8ce0"
+  "manifest_sha256": "ae8361fd8bc5f41343ea634ef46e0af21c845e74341e9ab14ebcf72db819436a",
+  "initial_private_snapshot": {
+    "commit": "3ef6995ce49518640023f2b0a301755d07003650",
+    "files": 246,
+    "manifest_sha256": "01bc83e73532fb574410318e901ffa24c4dee21aa0222d8b6885e234d73f8ce0",
+    "technical_checks": "Original installation/build/render/security results retained below; not re-executed for documentation launch"
+  },
+  "documentation_review": {
+    "scope": "Documentation-only changes on approved initial snapshot; application functionality/assets unchanged",
+    "scoped_licensing_GO": "docs/public/legal/publication-licensing-review.md",
+    "release_notes": "docs/public/release/v0.1.0.md",
+    "milestones": "docs/public/release/milestones.md",
+    "application_tests_repeated": 0
+  }
 }

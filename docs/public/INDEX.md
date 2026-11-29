@@ -20,6 +20,9 @@ Copyright (c) 2026 Utkarsh Misra. All rights reserved in original owned portions
 | [Third-party inventory](legal/dependency-licenses.json) and [notice texts](legal/third-party-license-texts.txt) | Known upstream terms, without vendoring package code |
 | [Asset register](../../ASSET-LICENSES.md) | Excluded legacy images and original replacements |
 | [Historical SQL](../../docs/sql/README.md) | Frozen reviewed artifacts, not automatic migrations |
-| [Publication allowlist](PUBLICATION-ALLOWLIST.json) | Included files, hashes and exclusions; not upload authorization |
+| [Scoped licensing GO](legal/publication-licensing-review.md) | Actual source-publication obligations versus future redistribution follow-ups |
+| [v0.1.0 release notes](release/v0.1.0.md) | Reconstructed portfolio variant, scope and provenance |
+| [Milestones](release/milestones.md) | Accepted application milestones and authorized portfolio launch |
+| [Publication allowlist](PUBLICATION-ALLOWLIST.json) | Reviewed source/docs inventory, original snapshot reference and exclusions |
 
 This index replaces no private release record. Private evidence, real test accounts, environment values, encrypted archives and local workspace metadata are omitted. The original 370-file capture and source DMG remain unchanged. New copy-level checks do not prove the full Step 124 handoff or a deployed-source Git mapping.
